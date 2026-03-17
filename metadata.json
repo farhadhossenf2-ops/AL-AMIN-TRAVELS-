@@ -1,0 +1,9 @@
+{
+  "name": "Al-Amin Tour & Travels Mobile",
+  "description": "A professional mobile bridge for B2B and B2C travel services, featuring a unified portal for agents and customers.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Al-Amin Tour & Travels Mobile",
+  "short_name": "Al-Amin",
+  "description": "A professional mobile bridge for B2B and B2C travel services.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#065f46",
+  "theme_color": "#065f46",
+  "icons": [
+    {
+      "src": "https://picsum.photos/seed/travel/192/192",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://picsum.photos/seed/travel/512/512",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
